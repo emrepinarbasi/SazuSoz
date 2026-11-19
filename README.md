@@ -12,6 +12,16 @@ Sâz ü Söz; Türk Sanat Müziği ve Türk Halk Müziği notalarını arama, g�
 
 Kurulum dosyaları bu deponun **Releases** bölümünde yayımlanır.
 
+## Güncel masaüstü sürümü
+
+**Sâz ü Söz 1.0.3 — derleme 103**
+
+- [Windows 10/11 x64 kurulum dosyası](https://github.com/emrepinarbasi/SazuSoz/releases/download/v1.0.3/Saz-u-Soz-Windows-v1.0.3-Kurulum.exe)
+- [Windows 10/11 x64 portable paket](https://github.com/emrepinarbasi/SazuSoz/releases/download/v1.0.3/Saz-u-Soz-Windows-v1.0.3-Portable.zip)
+- [macOS Universal kurulum dosyası](https://github.com/emrepinarbasi/SazuSoz/releases/download/v1.0.3/Saz-u-Soz-macOS-Universal-Kurulum-v1.0.3.dmg)
+- [SHA-256 sağlama toplamları](https://github.com/emrepinarbasi/SazuSoz/releases/download/v1.0.3/SHA256SUMS-v1.0.3.txt)
+- [Sürüm notları ve tüm dosyalar](https://github.com/emrepinarbasi/SazuSoz/releases/tag/v1.0.3)
+
 ## V2.0 uygulama kimlikleri
 
 Sâz ü Söz, önceki uygulamadan bağımsız yeni bir uygulamadır:
